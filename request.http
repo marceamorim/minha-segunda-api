@@ -1,0 +1,61 @@
+PATCH localhost:5000/tarefas/1
+Content-Type: application/json
+
+{
+  "descricao":"Atualizando a tarefa ID1 via PATCH",
+
+}
+
+###
+DELETE localhost:5000/tarefas/2
+
+###
+
+POST http://127.0.0.1:5000/tarefas
+Content-Type: application/json
+
+{
+  "titulo":"Segunda tarefa",
+  "descricao": "Inserindo terceira tarefa",
+  "concluida": true
+}
+
+
+###Alunos
+
+GET http://127.0.0.1:5000/alunos/1
+
+###
+
+POST http://127.0.0.1:5000/alunos
+Content-Type: application/json
+
+{
+  "nome": "Lucineide Vidal",
+  "curso": "Teologia",
+  "efetivado": false
+}
+
+###
+
+PUT 127.0.0.1:5000/alunos/1
+Content-Type: application/json
+
+{
+  "nome": "Rafael Amorim",
+  "curso": "Técnico de Informática",
+  "efetivado": true
+}
+
+###
+
+PATCH 127.0.0.1:5000/alunos/1
+Content-Type: application/json
+
+{
+  "curso": "Administração"
+}
+
+###
+
+DELETE 127.0.0.1:5000/alunos/4
