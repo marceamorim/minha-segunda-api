@@ -305,4 +305,4 @@ def deletar_tarefa(id_tarefas):
     return jsonify({"mensagem": "Tarefa deletada"}), 200
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(host="0.0.0.0", port=5000, debug=True)  
